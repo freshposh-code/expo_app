@@ -34,6 +34,14 @@
         }
       ]
     ],
+    "expo-fonts": {
+      "sans-light": "./assets/fonts/PlusJakartaSans-Light.ttf",
+      "sans-regular": "./assets/fonts/PlusJakartaSans-Regular.ttf",
+      "sans-medium": "./assets/fonts/PlusJakartaSans-Medium.ttf",
+      "sans-semibold": "./assets/fonts/PlusJakartaSans-SemiBold.ttf",
+      "sans-bold": "./assets/fonts/PlusJakartaSans-Bold.ttf",
+      "sans-extrabold": "./assets/fonts/PlusJakartaSans-ExtraBold.ttf"
+    },
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true

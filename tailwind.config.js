@@ -23,6 +23,12 @@ module.exports = {
         18: "72px",
         30: "120px",
       },
+      minHeight: {
+        50: "200px",
+      },
+      borderRadius: {
+        "4xl": "32px",
+      },
       fontFamily: {
         sans: ["sans-regular"],
         "sans-light": ["sans-light"],
